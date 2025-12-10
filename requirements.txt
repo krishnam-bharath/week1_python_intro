@@ -1,0 +1,2 @@
+# No external libraries needed for this program
+python>=3.8
