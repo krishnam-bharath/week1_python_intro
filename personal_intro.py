@@ -7,5 +7,5 @@ hobby = input("Enter your hobby: ")
 
 print("\n--- Welcome Message ---")
 print(f"Hello {name}! You are {age} years old and you love {hobby}.")
-print("Nice to meet you! 😊")
+print("Nice to meet you! ")
 
